@@ -1,0 +1,491 @@
+/* ═══════════════════════════════════════════════════════════
+   AI RESUME STUDIO — Professional Royal Blue & White Theme
+   Designer: Production-grade Streamlit CSS
+   Palette: Royal Blue #1B3A8C | White #FFFFFF | Gold #C9A84C
+═══════════════════════════════════════════════════════════ */
+
+/* ── Google Fonts ────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+/* ── CSS Variables ───────────────────────────────────────── */
+:root {
+    --royal:       #1B3A8C;
+    --royal-dark:  #0F2460;
+    --royal-light: #2952C4;
+    --gold:        #C9A84C;
+    --gold-light:  #E8C97A;
+    --white:       #FFFFFF;
+    --off-white:   #F7F8FC;
+    --card-bg:     #FFFFFF;
+    --border:      #E2E8F0;
+    --text-dark:   #0F1C3F;
+    --text-mid:    #4A5568;
+    --text-light:  #94A3B8;
+    --success:     #059669;
+    --warning:     #D97706;
+    --error:       #DC2626;
+    --shadow-sm:   0 1px 3px rgba(27,58,140,0.08), 0 1px 2px rgba(0,0,0,0.06);
+    --shadow-md:   0 4px 16px rgba(27,58,140,0.12), 0 2px 4px rgba(0,0,0,0.05);
+    --shadow-lg:   0 10px 40px rgba(27,58,140,0.18);
+    --radius:      12px;
+    --radius-sm:   8px;
+    --radius-lg:   16px;
+}
+
+/* ── Global Reset ────────────────────────────────────────── */
+* { box-sizing: border-box; }
+
+.stApp {
+    background-color: var(--off-white) !important;
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+/* ── Hide Streamlit Default Elements ─────────────────────── */
+#MainMenu { visibility: hidden; }
+footer    { visibility: hidden; }
+header    { visibility: hidden; }
+.stDeployButton { display: none; }
+
+/* ── Sidebar ─────────────────────────────────────────────── */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, var(--royal-dark) 0%, var(--royal) 60%, var(--royal-light) 100%) !important;
+    border-right: none !important;
+    box-shadow: 4px 0 24px rgba(15,36,96,0.25) !important;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    padding: 0 !important;
+}
+
+[data-testid="stSidebar"] .stMarkdown p,
+[data-testid="stSidebar"] .stMarkdown li,
+[data-testid="stSidebar"] label {
+    color: rgba(255,255,255,0.85) !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.9rem !important;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+    font-family: 'Playfair Display', serif !important;
+}
+
+/* Sidebar radio (navigation) */
+[data-testid="stSidebar"] .stRadio > label {
+    color: rgba(255,255,255,0.7) !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stSidebar"] .stRadio div[role="radiogroup"] label {
+    color: rgba(255,255,255,0.9) !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.95rem !important;
+    font-weight: 500 !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    padding: 10px 14px !important;
+    border-radius: var(--radius-sm) !important;
+    transition: background 0.2s !important;
+    display: block !important;
+    width: 100% !important;
+}
+
+[data-testid="stSidebar"] .stRadio div[role="radiogroup"] label:hover {
+    background: rgba(255,255,255,0.12) !important;
+}
+
+[data-testid="stSidebar"] .stRadio div[role="radiogroup"] [aria-checked="true"] + label,
+[data-testid="stSidebar"] .stRadio div[role="radiogroup"] label[data-checked="true"] {
+    background: rgba(201,168,76,0.25) !important;
+    color: var(--gold-light) !important;
+}
+
+/* Sidebar divider */
+[data-testid="stSidebar"] hr {
+    border-color: rgba(255,255,255,0.15) !important;
+    margin: 12px 0 !important;
+}
+
+/* Sidebar button (Clear Data) */
+[data-testid="stSidebar"] .stButton > button {
+    background: rgba(255,255,255,0.1) !important;
+    color: rgba(255,255,255,0.8) !important;
+    border: 1px solid rgba(255,255,255,0.2) !important;
+    border-radius: var(--radius-sm) !important;
+    font-size: 0.85rem !important;
+    width: 100% !important;
+    transition: all 0.2s !important;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+    background: rgba(255,255,255,0.18) !important;
+    border-color: rgba(255,255,255,0.35) !important;
+}
+
+/* ── Main Content Area ───────────────────────────────────── */
+.main .block-container {
+    padding: 2rem 2.5rem 3rem !important;
+    max-width: 900px !important;
+}
+
+@media (max-width: 768px) {
+    .main .block-container {
+        padding: 1.2rem 1rem 2rem !important;
+    }
+}
+
+/* ── Typography ──────────────────────────────────────────── */
+h1 {
+    font-family: 'Playfair Display', serif !important;
+    color: var(--text-dark) !important;
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+    line-height: 1.2 !important;
+    margin-bottom: 0.25rem !important;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif !important;
+    color: var(--text-dark) !important;
+    font-size: 1.4rem !important;
+    font-weight: 600 !important;
+    margin-top: 1.75rem !important;
+    margin-bottom: 0.75rem !important;
+}
+
+h3 {
+    font-family: 'DM Sans', sans-serif !important;
+    color: var(--text-dark) !important;
+    font-size: 1.05rem !important;
+    font-weight: 600 !important;
+    margin-bottom: 0.5rem !important;
+}
+
+p, .stMarkdown p {
+    font-family: 'DM Sans', sans-serif !important;
+    color: var(--text-mid) !important;
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+}
+
+/* ── Inputs & Fields ─────────────────────────────────────── */
+.stTextInput > div > div > input,
+.stTextArea > div > div > textarea,
+.stSelectbox > div > div > div {
+    background-color: var(--white) !important;
+    color: var(--text-dark) !important;
+    border: 1.5px solid var(--border) !important;
+    border-radius: var(--radius-sm) !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.95rem !important;
+    padding: 0.6rem 0.85rem !important;
+    box-shadow: var(--shadow-sm) !important;
+    transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+.stTextInput > div > div > input:focus,
+.stTextArea > div > div > textarea:focus {
+    border-color: var(--royal) !important;
+    box-shadow: 0 0 0 3px rgba(27,58,140,0.12) !important;
+    outline: none !important;
+}
+
+.stTextInput > div > div > input::placeholder,
+.stTextArea > div > div > textarea::placeholder {
+    color: var(--text-light) !important;
+}
+
+/* Labels */
+.stTextInput label,
+.stTextArea label,
+.stSelectbox label,
+.stFileUploader label,
+.stRadio label {
+    color: var(--text-dark) !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.88rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.02em !important;
+    margin-bottom: 4px !important;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.stButton > button {
+    background: linear-gradient(135deg, var(--royal) 0%, var(--royal-light) 100%) !important;
+    color: var(--white) !important;
+    border: none !important;
+    border-radius: var(--radius-sm) !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.95rem !important;
+    font-weight: 600 !important;
+    padding: 0.6rem 1.5rem !important;
+    letter-spacing: 0.02em !important;
+    box-shadow: 0 4px 14px rgba(27,58,140,0.3) !important;
+    transition: all 0.2s ease !important;
+    cursor: pointer !important;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, var(--royal-dark) 0%, var(--royal) 100%) !important;
+    box-shadow: 0 6px 20px rgba(27,58,140,0.4) !important;
+    transform: translateY(-1px) !important;
+}
+
+.stButton > button:active {
+    transform: translateY(0) !important;
+    box-shadow: 0 2px 8px rgba(27,58,140,0.3) !important;
+}
+
+/* Download button — Gold accent */
+.stDownloadButton > button {
+    background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%) !important;
+    color: var(--text-dark) !important;
+    border: none !important;
+    border-radius: var(--radius-sm) !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.95rem !important;
+    font-weight: 700 !important;
+    padding: 0.65rem 1.5rem !important;
+    box-shadow: 0 4px 14px rgba(201,168,76,0.35) !important;
+    transition: all 0.2s ease !important;
+    letter-spacing: 0.02em !important;
+}
+
+.stDownloadButton > button:hover {
+    box-shadow: 0 6px 20px rgba(201,168,76,0.5) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* ── File Uploader ───────────────────────────────────────── */
+[data-testid="stFileUploaderDropzone"] {
+    background-color: var(--white) !important;
+    border: 2px dashed var(--border) !important;
+    border-radius: var(--radius) !important;
+    padding: 2rem !important;
+    transition: border-color 0.2s !important;
+}
+
+[data-testid="stFileUploaderDropzone"]:hover {
+    border-color: var(--royal) !important;
+    background-color: rgba(27,58,140,0.02) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] p,
+[data-testid="stFileUploaderDropzone"] span {
+    color: var(--text-mid) !important;
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+/* ── Alerts ──────────────────────────────────────────────── */
+.stSuccess {
+    background-color: #ECFDF5 !important;
+    border-left: 4px solid var(--success) !important;
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0 !important;
+    color: #065F46 !important;
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+.stError {
+    background-color: #FEF2F2 !important;
+    border-left: 4px solid var(--error) !important;
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0 !important;
+    color: #991B1B !important;
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+.stWarning {
+    background-color: #FFFBEB !important;
+    border-left: 4px solid var(--warning) !important;
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0 !important;
+    color: #92400E !important;
+}
+
+.stInfo {
+    background-color: #EFF6FF !important;
+    border-left: 4px solid var(--royal) !important;
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0 !important;
+    color: var(--royal-dark) !important;
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+/* ── Metric Cards ────────────────────────────────────────── */
+[data-testid="metric-container"] {
+    background: var(--white) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius) !important;
+    padding: 1.25rem !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+
+[data-testid="metric-container"] [data-testid="stMetricLabel"] {
+    color: var(--text-mid) !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.8rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.06em !important;
+}
+
+[data-testid="metric-container"] [data-testid="stMetricValue"] {
+    color: var(--text-dark) !important;
+    font-family: 'Playfair Display', serif !important;
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+}
+
+/* ── Dividers ────────────────────────────────────────────── */
+hr {
+    border: none !important;
+    border-top: 1px solid var(--border) !important;
+    margin: 1.5rem 0 !important;
+}
+
+/* ── Radio Buttons ───────────────────────────────────────── */
+.stRadio div[role="radiogroup"] {
+    gap: 8px !important;
+}
+
+.stRadio div[role="radiogroup"] label {
+    background: var(--white) !important;
+    border: 1.5px solid var(--border) !important;
+    border-radius: var(--radius-sm) !important;
+    padding: 10px 16px !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.92rem !important;
+    font-weight: 500 !important;
+    color: var(--text-dark) !important;
+    transition: all 0.18s !important;
+    cursor: pointer !important;
+}
+
+.stRadio div[role="radiogroup"] label:hover {
+    border-color: var(--royal) !important;
+    background: rgba(27,58,140,0.04) !important;
+}
+
+/* ── Spinner ─────────────────────────────────────────────── */
+.stSpinner > div {
+    border-top-color: var(--royal) !important;
+}
+
+/* ── Tabs ────────────────────────────────────────────────── */
+.stTabs [data-baseweb="tab-list"] {
+    background: transparent !important;
+    gap: 4px !important;
+    border-bottom: 2px solid var(--border) !important;
+}
+
+.stTabs [data-baseweb="tab"] {
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.9rem !important;
+    font-weight: 600 !important;
+    color: var(--text-mid) !important;
+    padding: 10px 20px !important;
+    border-radius: 6px 6px 0 0 !important;
+    background: transparent !important;
+    border: none !important;
+    transition: all 0.2s !important;
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--royal) !important;
+    border-bottom: 2px solid var(--royal) !important;
+    background: rgba(27,58,140,0.05) !important;
+}
+
+/* ── Caption / Small text ────────────────────────────────── */
+.stCaption, small {
+    color: var(--text-light) !important;
+    font-family: 'DM Sans', sans-serif !important;
+    font-size: 0.82rem !important;
+}
+
+/* ── Scrollbar ───────────────────────────────────────────── */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--off-white);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+}
+
+/* ── Card Helper Class ───────────────────────────────────── */
+.resume-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1rem;
+}
+
+/* ── Page Header Strip ───────────────────────────────────── */
+.page-header {
+    background: linear-gradient(135deg, var(--royal) 0%, var(--royal-light) 100%);
+    border-radius: var(--radius-lg);
+    padding: 2rem 2.5rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow-md);
+}
+
+.page-header h1 {
+    color: var(--white) !important;
+    margin-bottom: 0.25rem !important;
+}
+
+.page-header p {
+    color: rgba(255,255,255,0.8) !important;
+    margin: 0 !important;
+    font-size: 0.95rem !important;
+}
+
+/* ── Score Badge ─────────────────────────────────────────── */
+.score-badge {
+    display: inline-block;
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--royal);
+    background: rgba(27,58,140,0.07);
+    border: 3px solid var(--royal);
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    line-height: 94px;
+    text-align: center;
+    box-shadow: var(--shadow-md);
+}
+
+/* ── Mobile Responsive ───────────────────────────────────── */
+@media (max-width: 640px) {
+    h1 { font-size: 1.5rem !important; }
+    h2 { font-size: 1.2rem !important; }
+    .page-header { padding: 1.25rem 1.5rem !important; }
+    .stButton > button,
+    .stDownloadButton > button {
+        width: 100% !important;
+        padding: 0.75rem 1rem !important;
+    }
+    .stRadio div[role="radiogroup"] {
+        flex-direction: column !important;
+    }
+    .stRadio div[role="radiogroup"] label {
+        width: 100% !important;
+    }
+}

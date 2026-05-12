@@ -1,0 +1,35 @@
+# ===================================
+# SENSITIVE FILES — NEVER UPLOAD
+# ===================================
+
+# Secret API keys — MOST IMPORTANT
+.env
+.env.local
+.env.production
+
+# Python cache files — not needed
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# VS Code settings
+.vscode/
+
+# User uploaded files
+uploads/
+*.pdf
+*.docx
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
