@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Resume Studio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0F1C3F;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .container { max-width: 640px; padding: 2rem; }
+    .crown { font-size: 4rem; margin-bottom: 1rem; }
+    h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .gold { color: #C9A84C; }
+    p { color: rgba(255,255,255,0.7); font-size: 1.1rem;
+        margin: 1rem 0 2rem; line-height: 1.6; }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #C9A84C, #E8C97A);
+      color: #0F1C3F;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.9rem 2.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 20px rgba(201,168,76,0.4);
+    }
+    .btn:hover { transform: translateY(-2px);
+                 box-shadow: 0 8px 30px rgba(201,168,76,0.5); }
+    .features {
+      display: flex; gap: 1rem; margin-top: 3rem;
+      flex-wrap: wrap; justify-content: center;
+    }
+    .feature {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px; padding: 1.25rem 1.5rem;
+      flex: 1; min-width: 160px;
+    }
+    .feature .icon { font-size: 1.75rem; margin-bottom: 0.5rem; }
+    .feature h3 { font-size: 0.95rem; color: #fff; }
+    .feature p { font-size: 0.82rem; color: rgba(255,255,255,0.55);
+                 margin: 0.25rem 0 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="crown">👑</div>
+    <h1>AI <span class="gold">Resume</span> Studio</h1>
+    <p>Build, analyze, and perfect your resume in minutes.<br>
+       Powered by AI · Made in Lahore 🇵🇰</p>
+    <a class="btn"
+       href="https://huggingface.co/spaces/YOUR_USERNAME/ai-resume-studio"
+       target="_blank">
+      🚀 Launch App — Free
+    </a>
+    <div class="features">
+      <div class="feature">
+        <div class="icon">🔍</div>
+        <h3>Resume Analyzer</h3>
+        <p>ATS score + AI feedback</p>
+      </div>
+      <div class="feature">
+        <div class="icon">📝</div>
+        <h3>Resume Builder</h3>
+        <p>4 templates · Word export</p>
+      </div>
+      <div class="feature">
+        <div class="icon">✉️</div>
+        <h3>Cover Letter</h3>
+        <p>AI-written in seconds</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
